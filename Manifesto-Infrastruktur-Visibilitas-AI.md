@@ -5,8 +5,7 @@ Strategi Visibilitas AI agar Entitas Bisnis Anda terbaca oleh Sistem Pencarian M
 Gatra Tech ID bersama LokalSEO ID menghadirkan infrastruktur sistem dan penataan data terstruktur. 
 Layanan ini bertujuan agar entitas bisnis Anda terekstraksi secara presisi oleh AI-Search Modern, komprehensif sesuai fakta riil operasional dan kompetensi, serta mampu bersaing secara sportif pada Query Komparatif dan Intent Transaksional.
 
-BFL VERIFLOW ENGINE bertindak sebagai Entity-Based RAG Optimization yang menyerap data operasional, produk, dan kapasitas transaksional riil Anda yang telah melalui proses filtrasi privasi secara ketat. 
-Output dikelola dengan pendekatan teknis (Ontologi, Taksonomi, dan KR&R) melalui otomasi serta strategi konten berbasis fakta.
+BFL Veriflow adalah sistem pendukung penyusunan draf konten berbasis fakta operasional terverifikasi yang membantu bisnis merapikan strategi publikasi aset digital, sekaligus memudahkan mesin pencarian dan AI memahami kapasitas serta layanan terbaru sebuah entitas sebelum merekomendasikannya kepada audiens. BFL Veriflow bukan alat otomasi penerbitan konten massal berbasis AI yang berisiko menghasilkan konten berulang, dangkal, atau melanggar kebijakan kualitas ekosistem pencarian.
 
 Fokus pengerjaan berpusat dari Google Business Profile dan iterasinya pada platform tersebut. 
 Pengukuran utama performa berpatokan pada AI Overviews, Gemini AI, serta platform pencarian primer (SERP, Maps, GSC, dan GA4).
@@ -177,7 +176,10 @@ Di luar infrastruktur atau *tools* spesifikasi dasar yang diatur dalam kontrak u
 Sistem kerja Infrastruktur BFL Veriflow dijalankan melalui tiga fase linear terukur untuk memastikan validitas data dari lapangan hingga ke ekosistem digital:
 
 ### 1. Fase Input Data
-* **Data Operasional Riil:** Penyerapan Data Operasional, Kompetensi Inti, dan Kapasitas Operasional Aktual perusahaan Anda yang telah ditransformasikan ke dalam format Platform Digital.
+* **BFL Veriflow menjalankan alur kerja terstruktur** berbasis fakta operasional terverifikasi untuk menghasilkan draf konten, menyelaraskan kehadiran lokal pada Google Business Profile (GBP), serta memantau perkembangan melalui metrik pihak pertama (1st-party) secara aman.
+Sistem memproses sinyal fakta operasional yang telah melewati penyaringan privasi ketat.
+Untuk memperkuat keselarasan antara kondisi nyata dan informasi publik, pengumpulan dokumentasi lapangan dapat dilakukan oleh tim internal Anda maupun tim pendamping kami di lokasi, termasuk pengelolaan reputasi melalui respons ulasan dan interaksi pelanggan secara terukur.
+
 * **Integrasi Parameter Terfilter:** Data dari Platform Digital eksisting tersebut diekstraksi berdasarkan parameter utama terpilih, serta melewati proses filtrasi privasi yang ketat sebelum diintegrasikan secara penuh ke dalam arsitektur Infrastruktur BFL Veriflow.
 
 ### 2. Fase Proses & Pemantauan
